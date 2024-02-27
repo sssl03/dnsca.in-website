@@ -42,7 +42,7 @@ body {
 
 @keyframes fadeIn {
 	0% {opacity:0;}
-	60%{opacity:0;}
+	67%{opacity:0;}
 	100% {opacity:100%;}
 }
 #container {
@@ -52,7 +52,11 @@ body {
 }
 
 #container * {
-	text-align:left; /* to counter the "text-align:center;" in its parent div(s) */
+	text-align:justify; /* to counter the "text-align:center;" in its parent div(s) */
+}
+#container ul li,
+#container .accA h3 {
+	text-align: left;
 }
 
 #header{
