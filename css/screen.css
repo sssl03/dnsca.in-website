@@ -1,0 +1,194 @@
+/* 
+author: http://setwrite.in/
+*/
+
+
+@charset "utf-8";
+@import url(http://fonts.googleapis.com/css?family=Lato:400,700,900);
+
+u { /* i've cheated with <u>. i wanted to ensure that only links bore underlines. */ 
+	text-transform: none; text-decoration:none; }
+em { font-style:italic; }
+strong, b { font-weight:700; }
+
+hr {
+	border:none; 
+	/* "border:none;" to eliminate the default "border: 1px inset;" attribute, 
+	as explained in: http://www.w3.org/TR/CSS2/sample.html */
+	border-top:rgba(0,0,0,.15) solid 1px;
+	margin: 5em auto;
+	padding:0;
+	max-width: 56em; /* mirrors the value of "effective max-width" from <p> = p.font-size * p.max-width */
+}
+
+
+/* ************************************************** */
+
+* {transition: .75s; transition-timing-function: ease-in-out;}
+
+body {
+	margin:0; padding:0; /* ?because defaults may not be consistent across browsers */
+	margin: 0 auto; width: 100%; text-align: center; /* to centre the content (PS. need ALL these specifications) */
+	/*background-color: rgba(204,159,0,1);*/
+	/*background: #fff url("bg-inv.png") repeat;*/
+	/*background-color: rgba(245,190,0,.67);*/
+	background: none;
+	font: 85% 'Lato', Helvetica, Arial, sans-serif;
+	font-weight: 400;
+	color:rgba(0,0,0,.9);
+	line-height: 1.4em;
+	height: 100%;
+}
+
+@keyframes fadeIn {
+	0% {opacity:0;}
+	60%{opacity:0;}
+	100% {opacity:100%;}
+}
+#container {
+	margin: 0 auto; max-width: /*90%*/ 1024px; text-align:center; /* to centre the content (PS. yes, we need ALL these specifications) */
+	padding: 5em 5%;
+	animation: fadeIn 3s; transition-timing-function: ease-in-out;
+}
+
+#container * {
+	text-align:left; /* to counter the "text-align:center;" in its parent div(s) */
+}
+
+#header{
+	max-width:56em;
+	margin: 0 auto;
+	color:rgb(200,150,0);
+}
+#header *:last-child {
+	margin-bottom:0;
+}
+#header p {
+	font-size:2.25em;
+	margin-top: -1em;
+}
+
+h1,h2,h3 {
+	font-weight:900;
+}
+h1 {
+	font-size:2.5em; 
+	max-width:22.4em; /* use formula: {{ max-width * font-size = 56em }} */
+	margin: 1.2em auto; /* use formula: {{ margin * font-size = 3em }} */
+}
+h2, h3 {
+	font-size:1.5em;
+	max-width:37.33em; /* use formula: {{ max-width * font-size = 56em }} */
+	margin: 2em auto; /* use formula: {{ margin * font-size = 3em }} */
+	line-height: 1.5em;
+}
+h2 {
+	color:rgb(200,150,0);
+	text-transform:uppercase;
+}
+
+p, ul {
+	font-size:1.5em; 
+	max-width:37.33em; /* use formula: {{ max-width * font-size = 56em }} */
+	margin: 3em auto; /* use formula: {{ margin * font-size = 3em }} */
+	line-height: 1.5em;
+}
+
+ul {
+	margin: 1em auto;
+}
+li {
+	margin: 0 auto;
+}
+h2+p {
+	margin-top:0;
+}
+p+p, p+ul,
+h3+p, h3+ul,
+.accordion+p {
+	margin-top:-2em;
+}
+
+img {
+	display:block;
+	width:100%;
+	margin: 3em auto;
+}
+
+iframe /* on dnsca.in, an iframe holds the google map */ {
+	width: 100%;
+	height: 36em;
+	opacity:.75;	
+}
+iframe:hover, iframe:active {
+	opacity:1;
+}
+.screen-screen {
+	display:inherit;
+}
+.screen-device {
+	display:none;
+}
+
+
+/* ************************************************** */
+
+
+a { text-decoration: underline; color:inherit; }
+a:link {} 
+a:visited {}
+a:hover { text-decoration:none; background:rgba(200,150,0,.15); }
+a:active { background: rgba(200,150,0,.5);}
+
+a {
+	padding: 0 .125em; 
+	border-bottom: #777 dotted 1px; 
+	text-decoration:none;
+}
+
+
+/* ************************************************** */
+
+
+.accA, .accB {
+	background-color:rgba(200,150,0,.15);
+	max-width:52em; /* 4em less than p's max-width */
+	padding:1em 2em;
+	margin:2px auto 0;
+}
+	.accA {
+		cursor:pointer;
+	}
+	.accB {
+		background-color:rgba(200,150,0,.5);
+		max-height:0; /* this one's important, because he is modulated by the script during the show/hide function */
+		overflow:hidden;
+		margin-top:0;
+		padding:0 2em;
+	}
+.accA:hover, .accA.active {
+	background-color:rgba(200,150,0,.5);
+}
+.accA:before {
+    content: "\002B";
+    font-size:2em;
+    float:right;
+    font-weight:bold;
+    margin:.67em 0;
+    opacity:.75;
+}
+.accA.active:before {
+	content: "\2212";
+}
+.accA h3 {
+	margin-top:.5em;
+	margin-bottom:.5em;
+}
+.accA p {
+	margin-bottom:.5em;
+	margin-top:.5em;
+}
+.accB p, .accB ul {
+	/*max-width:52em;*/
+	margin: 0em auto 2em;
+}

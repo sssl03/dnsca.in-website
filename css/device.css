@@ -1,0 +1,67 @@
+/* 
+author: http://setwrite.in/
+*/
+
+@media screen and (max-device-width:768px) {
+	/* 
+	margins (top,bottom) are halved 
+	*/
+	hr {
+		max-width:100%;
+		margin:3.5em auto;
+		border-color:rgba(0,0,0,.15);
+	}
+	body {
+		font-size:.67em;
+		/*background: #fff;*/
+	}
+	#container {
+		padding:2em 5%;
+	}
+	#header {
+		margin-left:0;
+		margin-bottom:-1em;
+		font-size:1em;
+	}
+	h1, h2, h3, p, ul, li, .accA, .accB {
+		max-width:100%;
+		line-height:150%;
+	}
+	h1 {;
+		margin: .67em auto; 
+	}
+	h2 {
+		margin: 1.5em auto; 
+	}
+	
+	p {
+		margin: 1.5em auto;
+	}
+	.accA p, .accB p {
+		margin-top:0;
+	}
+	p+p, 
+	h2+p,
+	h3+ul {
+		margin-top:-.75em;
+	}
+	h1+p {
+		margin-top: 1em;
+	}
+	img {
+		margin:1.5em auto;
+	}
+	iframe {
+		width: 100%;
+		height: 45em;	
+	}
+	.screen-screen {
+		display:none;
+	}
+	.screen-device {
+		display:inherit;
+	}
+	.accA.active, .accB {
+		background-color:rgba(200,150,0,.5);
+	}
+}
