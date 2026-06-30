@@ -24,8 +24,6 @@ hr {
 
 /* ************************************************** */
 
-* {transition: .75s; transition-timing-function: ease-in-out;}
-
 body {
 	margin:0; padding:0; /* ?because defaults may not be consistent across browsers */
 	margin: 0 auto; width: 100%; text-align: center; /* to centre the content (PS. need ALL these specifications) */
@@ -159,6 +157,7 @@ a {
 	max-width:52em; /* 4em less than p's max-width */
 	padding:1em 2em;
 	margin:2px auto 0;
+	transition: .75s; transition-timing-function: ease-in-out;
 }
 	.accA {
 		cursor:pointer;
